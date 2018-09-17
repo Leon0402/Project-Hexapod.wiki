@@ -1,1 +1,1 @@
-# C++ Core Interface
+C++ Core Interface
